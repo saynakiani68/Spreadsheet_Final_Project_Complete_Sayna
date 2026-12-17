@@ -21,7 +21,7 @@ This result applies to the **original project**, before the corrections.
 
 ## Required final verification on student computer
 
-1. Open `Spreadsheet_Final_Project_Corrected/pom.xml` in IntelliJ (Java SDK 21).
+1. Open `` in IntelliJ (Java SDK 21).
 2. Open Maven → Lifecycle → **test**.
 3. Confirm that all **79 tests** pass with no failures or errors, and `BUILD SUCCESS`.
 4. Run `spreadsheet.Main` and confirm save/load, editing, formula updates, and invalid input handling.
