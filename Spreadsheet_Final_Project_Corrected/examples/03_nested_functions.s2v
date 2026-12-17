@@ -1,0 +1,1 @@
+=SUMA(1,2,3);=MAX(5,MIN(8,3));=PROMEDIO(SUMA(2,4),6)
